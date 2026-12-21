@@ -11,7 +11,11 @@ namespace ConsoleAppAC
         public ClassSample() // cons
         {
             Console.WriteLine("Constructor called");
-        }   
+        }
+        public ClassSample(int x) // cons
+        {
+            Console.WriteLine("Constructor called");
+        }
         public  int Add()
         {
             int x = 43, y = 3, z;
