@@ -31,16 +31,23 @@ namespace ConsoleAppAC
             // constreadoly.M1();
             //  constreadoly.M1();
 
-            Parent p = new Parent();
-          //  p.Add();
-         //   p.Sub();
+            //  Parent p = new Parent();
+            //  p.Add();
+            //   p.Sub();
 
-            Child c = new Child();
-            c.Mul();
-           // c.Add();
-            c.Sub();
-          //  c.Div();
+            //  Child c = new Child();
+            //  c.Mul();
+            // c.Add();
+            //     c.Sub();
+            //  c.Div();
 
+
+            // ConstrChain c = new ConstrChain();
+            //  ChildConstrChain c1 = new ChildConstrChain();
+
+            RBIBank r = new RBIBank();
+            r.Withdraw();
+            r.Deposite();
         }
     }
 }
