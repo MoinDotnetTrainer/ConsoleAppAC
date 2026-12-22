@@ -91,10 +91,94 @@ namespace ConsoleAppAC
             //}
 
 
-            EmpManagement obj = new EmpManagement();
-            obj.EmpPerformance();
-            obj.Empprojects();
-            obj.EmpSal();
+            //EmpManagement obj = new EmpManagement();
+            //obj.EmpPerformance();
+            //obj.Empprojects();
+            //obj.EmpSal();
+
+            //GenEx obj = new GenEx();
+            //obj.M1(12,21);
+            //obj.M2<int, int>(12, 2);
+            //obj.M2<int, string>(12,"hi");
+            //obj.M3<string>("hi");
+
+            //GenClass<int> obj1 = new GenClass<int>();
+
+            //obj1.M1(12);
+            //obj1.M2(23);
+
+            //   Collections obj = new Collections();
+            //  obj.Arrayalist();
+
+            //   DelegatesExample obj = new DelegatesExample();
+            //obj.Add();
+            //obj.Sub();
+            //obj.Mul(12,2);
+            //obj.Div(12,2);
+
+            // cal1 c1 = new cal1(obj.Add);
+            // cal1 c2 = new cal1(obj.Sub);
+            //c1.Invoke();
+            // c2.Invoke();
+
+            // cal2 c3 = new cal2(obj.Mul);
+            //cal2 c4 = new cal2(obj.Div);
+            //c3.Invoke(12,2);
+            // c4.Invoke(12,2);
+
+
+            //cal1 c5 = new cal1(obj.Add);
+            //c5 += new cal1(obj.Sub);
+            //c5.Invoke();
+
+            // cal2 c6 = new cal2(obj.Mul);
+            // c6 += new cal2(obj.Div);
+            //  c6 -= new cal2(obj.Rem);
+            // c6.Invoke(12,2);
+
+
+            // executers
+
+            // sinle cast & muti cast
+            // one instance of del is invoking one class member --> single
+
+            //cal1 cal1 = () =>
+            //{
+            //    Console.WriteLine("some fun");
+            //};
+            //cal1.Invoke();
+
+            //cal2 cal2 = (x, y) =>
+            //{
+            //    return x + y;
+            //};
+            //int res = cal2.Invoke(12, 2);
+            //Console.WriteLine(res);
+
+            // pre define delegates , action fun predicate
+
+
+            Action<int, int> act = (x, y) =>
+            {
+                Console.WriteLine(x + y);
+            };
+            act.Invoke(12, 2);
+
+            Func<int, int, int> fun = (x, y) =>
+            {
+                int z = x + y;
+                return z;
+            };
+            int res = fun.Invoke(12, 12);
+            Console.WriteLine(res);
+
+            Predicate<bool> pred = (x) =>
+            {
+                return x;
+            };
+
+            bool result = pred.Invoke(true);
+            Console.WriteLine(result);
         }
     }
 }
