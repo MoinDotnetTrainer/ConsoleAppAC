@@ -1,5 +1,5 @@
 ﻿using System.Net.Http.Headers;
-
+using ClassLibraryAC;
 namespace ConsoleAppAC
 {
     internal class Program
@@ -76,20 +76,25 @@ namespace ConsoleAppAC
             // obj.Div();
 
 
-            try
-            {
-                Props.x_ = 10;
-                Props.y_ = 20;
-                Props.add();
-                int z = Props.x_ + Props.y_;
-                Console.WriteLine("The value of z is: " + z);
+            //try
+            //{
+            //    Props.x_ = 10;
+            //    Props.y_ = 20;
+            //    Props.add();
+            //    int z = Props.x_ + Props.y_;
+            //    Console.WriteLine("The value of z is: " + z);
 
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            
+            //}
+            //catch (Exception ex)
+            //{
+            //    Console.WriteLine(ex.Message);
+            //}
+
+
+            EmpManagement obj = new EmpManagement();
+            obj.EmpPerformance();
+            obj.Empprojects();
+            obj.EmpSal();
         }
     }
 }

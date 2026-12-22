@@ -7,4 +7,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Reference Include="ClassLibraryAC">
+      <HintPath>..\..\ClassLibraryAC\ClassLibraryAC\bin\Debug\net8.0\ClassLibraryAC.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 </Project>
