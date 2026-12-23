@@ -158,27 +158,74 @@ namespace ConsoleAppAC
             // pre define delegates , action fun predicate
 
 
-            Action<int, int> act = (x, y) =>
-            {
-                Console.WriteLine(x + y);
-            };
-            act.Invoke(12, 2);
+            /* Action<int, int> act = (x, y) =>
+             {
+                 Console.WriteLine(x + y);
+             };
+             act.Invoke(12, 2);
 
-            Func<int, int, int> fun = (x, y) =>
-            {
-                int z = x + y;
-                return z;
-            };
-            int res = fun.Invoke(12, 12);
-            Console.WriteLine(res);
+             Func<int, int, int> fun = (x, y) =>
+             {
+                 int z = x + y;
+                 return z;
+             };
+             int res = fun.Invoke(12, 12);
+             Console.WriteLine(res);
 
-            Predicate<bool> pred = (x) =>
-            {
-                return x;
-            };
+             Predicate<bool> pred = (x) =>
+             {
+                 return x;
+             };
 
-            bool result = pred.Invoke(true);
-            Console.WriteLine(result);
+             bool result = pred.Invoke(true);
+             Console.WriteLine(result);
+
+             */
+
+
+            // Main fun runs on a single thread --> top to bottom
+
+            //MultiThread obj = new MultiThread();
+            //Thread t1 = new Thread(obj.M1);
+            //Thread t2 = new Thread(obj.M2);
+            //t1.Start();
+            //t2.Start();
+
+
+            //Task t1 = Task.Run(() => Method1());
+
+            //Task t2 = Task.Run(() => Method2());
+
+            //await Task.WhenAll(t1, t2);
+
+            //Console.WriteLine("All tasks completed");
+
+           
+            WordCount obj = new WordCount();
+            Task t = new Task(obj.Exe1);
+            t.Start();
+            t.Wait();
+            Console.ReadLine();
+        }
+
+        static void Method1()
+        {
+            for (int i = 1; i <= 5; i++)
+            {
+                if (i==5)
+                {
+                    Thread.Sleep(4000);
+                }
+                Console.WriteLine("Task 1: " + i);
+            }
+        }
+
+        static void Method2()
+        {
+            for (int i = 1; i <= 5; i++)
+            {
+                Console.WriteLine("Task 2: " + i);
+            }
         }
     }
 }
