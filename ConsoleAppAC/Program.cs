@@ -209,26 +209,18 @@ namespace ConsoleAppAC
 
             LINQExamples obj = new LINQExamples();
             obj.LinqEx();
+
+
+
+
+
         }
 
-        static void Method1()
-        {
-            for (int i = 1; i <= 5; i++)
-            {
-                if (i==5)
-                {
-                    Thread.Sleep(4000);
-                }
-                Console.WriteLine("Task 1: " + i);
-            }
-        }
 
-        static void Method2()
-        {
-            for (int i = 1; i <= 5; i++)
-            {
-                Console.WriteLine("Task 2: " + i);
-            }
-        }
+
+
+
+
+
     }
 }
