@@ -200,12 +200,15 @@ namespace ConsoleAppAC
 
             //Console.WriteLine("All tasks completed");
 
-           
-            WordCount obj = new WordCount();
-            Task t = new Task(obj.Exe1);
-            t.Start();
-            t.Wait();
-            Console.ReadLine();
+
+            //WordCount obj = new WordCount();
+            //Task t = new Task(obj.Exe1);
+            //t.Start();
+            //t.Wait();
+            //Console.ReadLine();
+
+            LINQExamples obj = new LINQExamples();
+            obj.LinqEx();
         }
 
         static void Method1()
